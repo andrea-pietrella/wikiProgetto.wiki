@@ -11,7 +11,7 @@ Ogni pokémon viene curato automaticamente, sia se batte un avversario, sia se v
 
 Finita la modalità Arena (quindi dopo aver vinto il 10° round), si può scegliere di avviare la modalità Sandbox, che permette di continuare finché non si viene sconfitti, l'ideale per chi volesse sbloccare tutti i Pokémon.
 
-* [Funzionalità Implementate](Funzionalità Implementate)
+* [Funzionalità Implementate](Home)
 * [Responsabilità Classi](Responsabilità Classi)
 * [Organizzazione Dati E Persistenza](Organizzazione Dati E Persistenza)
 * [Meccanismi Per Nuove Funzionalità](Meccanismi Per Nuove Funzionalità)
