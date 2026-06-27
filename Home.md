@@ -1,4 +1,4 @@
-# Wiki di PokéArena
+# 🏀 Wiki di PokéArena 🏀
 ## 🎮 Descrizione Gioco
 Questo progetto è un gioco di ruolo (RPG) a turni basato sull'universo di pokémon, sviluppato in Java utilizzando la libreria grafica JavaFX per una semplice UI. Il gioco simula battaglie 1 contro 1, permettendo al giocatore di attaccare, curarsi, "catturare" nuovi Pokémon (battendoli) e progredire attraverso una serie di round fino alla vittoria (o continuando in modalità Sandbox). 
 
